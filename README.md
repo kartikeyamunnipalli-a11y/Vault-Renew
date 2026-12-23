@@ -1,4 +1,4 @@
-# Vault-Ren — Subscription Renewal Reminder
+# Vault-Renew — Subscription Renewal Reminder
 
 A full-stack application that tracks your subscriptions and reminds you before they renew. Upload invoices or documents, and OCR/AI extracts the subscription details automatically. Renewal reminders are delivered as push notifications.
 
